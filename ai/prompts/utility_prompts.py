@@ -62,5 +62,3 @@ Rules:
 - Strictly follow the schema.
 """
 }
-
-print(METADATA_GENERATOR_PROMPT)

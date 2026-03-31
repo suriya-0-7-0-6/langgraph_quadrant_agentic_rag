@@ -20,7 +20,7 @@ LOG_LEVEL = "DEBUG"
 QDRANT_HOST     = os.getenv("QDRANT_HOST", "localhost")
 QDRANT_PORT     = int(os.getenv("QDRANT_PORT", "6333"))
 COLLECTION_NAME = "rag_docs"
-DENSE_DIM       = 1536
+DENSE_DIMENSION = 1536
 
 
 POSTGRES_URI = os.getenv(
