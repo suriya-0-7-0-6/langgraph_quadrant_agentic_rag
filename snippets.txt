@@ -1,0 +1,23 @@
+posts: list[dict] = [
+    {
+        "id": 1,
+        "author": "Suriya",
+        "title": "Post 1",
+        "content": "Content 1",
+        "date_posted": "2022-01-01"
+    },
+    {
+        "id": 2,
+        "author": "Messi",
+        "title": "Post 2",
+        "content": "Content 2",
+        "date_posted": "2022-01-02"
+    },
+    {
+        "id": 3,
+        "author": "Dhoni",
+        "title": "Post 3",
+        "content": "Content 3",
+        "date_posted": "2022-01-03"
+    }
+]
